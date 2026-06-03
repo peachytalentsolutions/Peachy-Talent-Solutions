@@ -8,55 +8,56 @@
         /* Modern Reset and Variables */
         * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
         :root {
-            --primary: #FF7B54; /* Peachy Orange */
+            --primary: #FF7B54; /* Corporate Peach Accent */
             --primary-dark: #E05A36;
-            --dark: #2D3748;
+            --dark: #1A202C;
             --light: #F7FAFC;
             --white: #FFFFFF;
         }
         body { background-color: var(--light); color: var(--dark); line-height: 1.6; }
         
         /* Navigation */
-        header { background: var(--white); box-shadow: 0 2px 4px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 100; }
+        header { background: var(--white); box-shadow: 0 2px 4px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
         .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 20px; }
-        .logo { font-size: 24px; font-weight: bold; color: var(--primary); text-decoration: none; }
-        .nav-links a { margin-left: 20px; text-decoration: none; color: var(--dark); font-weight: 500; transition: color 0.3s; }
+        .logo { font-size: 22px; font-weight: bold; color: var(--dark); text-decoration: none; display: flex; align-items: center; gap: 8px; }
+        .logo span { color: var(--primary); }
+        .nav-links a { margin-left: 24px; text-decoration: none; color: #4A5568; font-weight: 500; transition: color 0.3s; }
         .nav-links a:hover { color: var(--primary); }
 
         /* Hero Section */
-        .hero { background: linear-gradient(135deg, #FFF0EC 0%, #FFE0D8 100%); padding: 100px 20px; text-align: center; }
-        .hero-container { max-width: 800px; margin: 0 auto; }
-        .hero h1 { font-size: 48px; color: var(--dark); margin-bottom: 20px; font-weight: 800; }
-        .hero p { font-size: 20px; color: #4A5568; margin-bottom: 30px; }
-        .cta-button { display: inline-block; background: var(--primary); color: var(--white); padding: 12px 30px; border-radius: 5px; text-decoration: none; font-weight: bold; transition: background 0.3s; }
+        .hero { background: linear-gradient(135deg, #FFF6F4 0%, #FFEBE5 100%); padding: 120px 20px; text-align: center; }
+        .hero-container { max-width: 850px; margin: 0 auto; }
+        .hero h1 { font-size: 44px; color: var(--dark); margin-bottom: 24px; font-weight: 700; letter-spacing: -0.5px; line-height: 1.2; }
+        .hero p { font-size: 18px; color: #4A5568; margin-bottom: 35px; max-width: 700px; margin-left: auto; margin-right: auto; }
+        .cta-button { display: inline-block; background: var(--primary); color: var(--white); padding: 14px 32px; border-radius: 4px; text-decoration: none; font-weight: 600; transition: background 0.3s; box-shadow: 0 4px 6px rgba(255,123,84,0.2); }
         .cta-button:hover { background: var(--primary-dark); }
 
         /* Services Section */
-        .services { max-width: 1200px; margin: 80px auto; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
-        .card { background: var(--white); padding: 40px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); text-align: center; border-top: 4px solid var(--primary); }
-        .card h2 { margin-bottom: 15px; color: var(--dark); }
-        .card p { color: #718096; }
+        .services { max-width: 1200px; margin: 90px auto; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; }
+        .card { background: var(--white); padding: 45px 35px; border-radius: 6px; box-shadow: 0 10px 25px rgba(0,0,0,0.03); text-align: left; border-top: 4px solid var(--primary); }
+        .card h2 { margin-bottom: 18px; color: var(--dark); font-size: 24px; }
+        .card p { color: #718096; font-size: 15px; }
 
         /* Contact & Form Section */
-        .contact-section { background: var(--white); padding: 80px 20px; }
-        .form-container { max-width: 600px; margin: 0 auto; background: var(--light); padding: 40px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
-        .form-container h2 { text-align: center; margin-bottom: 30px; color: var(--dark); }
-        .form-group { margin-bottom: 20px; }
-        .form-group label { display: block; margin-bottom: 8px; font-weight: 500; }
-        .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px; border: 1px solid #CBD5E0; border-radius: 5px; font-size: 16px; }
-        .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--primary); }
-        .submit-btn { width: 100%; background: var(--primary); color: var(--white); padding: 14px; border: none; border-radius: 5px; font-size: 16px; font-weight: bold; cursor: pointer; transition: background 0.3s; }
+        .contact-section { background: var(--white); padding: 90px 20px; border-top: 1px solid #E2E8F0; }
+        .form-container { max-width: 600px; margin: 0 auto; background: var(--light); padding: 45px; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.02); }
+        .form-container h2 { text-align: center; margin-bottom: 30px; color: var(--dark); font-size: 28px; }
+        .form-group { margin-bottom: 24px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 600; font-size: 14px; color: #4A5568; }
+        .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px 16px; border: 1px solid #CBD5E0; border-radius: 4px; font-size: 15px; background: var(--white); }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(255,123,84,0.1); }
+        .submit-btn { width: 100%; background: var(--primary); color: var(--white); padding: 14px; border: none; border-radius: 4px; font-size: 16px; font-weight: 600; cursor: pointer; transition: background 0.3s; }
         .submit-btn:hover { background: var(--primary-dark); }
 
         /* Footer */
-        footer { background: var(--dark); color: var(--white); text-align: center; padding: 40px 20px; font-size: 14px; }
-        footer p { opacity: 0.8; }
+        footer { background: #1A202C; color: #A0AEC0; text-align: center; padding: 50px 20px; font-size: 14px; border-top: 1px solid #2D3748; }
+        footer p { margin-bottom: 5px; }
 
         /* Responsive Design */
         @media (max-width: 768px) {
             .hero h1 { font-size: 32px; }
-            .nav-container { flex-direction: column; gap: 15px; }
-            .nav-links a { margin: 0 10px; }
+            .nav-container { flex-direction: column; gap: 15px; text-align: center; }
+            .nav-links a { margin: 0 12px; }
         }
     </style>
 </head>
@@ -65,10 +66,10 @@
     <!-- Header Navigation -->
     <header>
         <div class="nav-container">
-            <a href="#" class="logo">🍑 Peachy Talent Solutions</a>
+            <a href="#" class="logo">Peachy Talent <span>Solutions</span></a>
             <nav class="nav-links">
                 <a href="#services">Our Services</a>
-                <a href="#connect">Get Started</a>
+                <a href="#connect">Contact Us</a>
             </nav>
         </div>
     </header>
@@ -76,56 +77,56 @@
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-container">
-            <h1>Connecting Sweet Opportunities with Juicy Talent</h1>
-            <p>At Peachy Talent Solutions Limited, we specialize in matching industry-leading companies with top-tier professionals. Your next growth milestone starts here.</p>
-            <a href="#connect" class="cta-button">Join Our Network</a>
+            <h1>Aligning Exceptional Corporate Talent with Strategic Opportunities</h1>
+            <p>At Peachy Talent Solutions Limited, we bridge the gap between industry-leading organizations and top-tier professionals. We streamline workforce optimization and specialized placement solutions to drive organizational growth.</p>
+            <a href="#connect" class="cta-button">Partner With Us</a>
         </div>
     </section>
 
     <!-- Services Grid -->
     <section class="services" id="services">
         <div class="card">
-            <h2>For Employers</h2>
-            <p>Scale your workforce with vetted, highly skilled professionals. We manage the sourcing, screening, and placement process seamlessly so you can focus on business growth.</p>
+            <h2>For Corporate Clients</h2>
+            <p>Scale your workforce efficiently with fully vetted, highly skilled professionals. Our bespoke talent acquisition process handles rigorous sourcing and screening so your internal teams can remain focused on execution.</p>
         </div>
         <div class="card">
-            <h2>For Job Seekers</h2>
-            <p>Elevate your professional path. Get matched with top remote, hybrid, and on-site career roles that align perfectly with your skillset and long-term professional aspirations.</p>
+            <h2>For Specialized Professionals</h2>
+            <p>Advance your professional trajectory. We map exceptional candidates to executive, remote, and strategic hybrid roles that align precisely with technical expertise and professional growth objectives.</p>
         </div>
     </section>
 
     <!-- Interactive Data Capture Form -->
     <section class="contact-section" id="connect">
         <div class="form-container">
-            <h2>Connect With Our Team</h2>
+            <h2>Engagement Inquiry</h2>
             
-            <!-- Replace 'your_email@example.com' inside the action attribute below with your real email address -->
-            <form action="https://formspree.io" method="POST">
+            <!-- Replace the URL inside action="" with your real Formspree endpoint URL -->
+            <form action="https://formspree.io/f/xykagdla" method="POST">
                 <div class="form-group">
-                    <label for="name">Full Name / Company Name</label>
-                    <input type="text" id="name" name="name" required placeholder="John Doe or Acme Corp">
+                    <label for="name">Full Name / Organization Name</label>
+                    <input type="text" id="name" name="name" required placeholder="e.g., Jane Doe or Enterprise Corp">
                 </div>
                 
                 <div class="form-group">
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email" name="email" required placeholder="name@domain.com">
+                    <label for="email">Business Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="name@company.com">
                 </div>
 
                 <div class="form-group">
-                    <label for="type">I am a...</label>
+                    <label for="type">I am contacting you as an...</label>
                     <select id="type" name="user_type" required>
-                        <option value="" disabled selected>Select an option</option>
-                        <option value="Employer">Employer looking to hire</option>
-                        <option value="Job Seeker">Job Seeker looking for work</option>
+                        <option value="" disabled selected>Select option</option>
+                        <option value="Employer">Employer seeking talent solutions</option>
+                        <option value="Job Seeker">Professional exploring career options</option>
                     </select>
                 </div>
 
                 <div class="form-group">
-                    <label for="message">How can Peachy Talent assist you?</label>
-                    <textarea id="message" name="message" rows="4" required placeholder="Tell us about your open roles or your career background..."></textarea>
+                    <label for="message">Scope of Inquiry</label>
+                    <textarea id="message" name="message" rows="4" required placeholder="Please provide brief details regarding your hiring criteria or career background..."></textarea>
                 </div>
 
-                <button type="submit" class="submit-btn">Submit Request</button>
+                <button type="submit" class="submit-btn">Submit Inquiry</button>
             </form>
         </div>
     </section>
@@ -133,6 +134,7 @@
     <!-- Footer -->
     <footer>
         <p>&copy; 2026 Peachy Talent Solutions Limited. All rights reserved.</p>
+        <p style="font-size: 12px; margin-top: 10px; opacity: 0.6;">Corporate Recruitment & Placement Specialists</p>
     </footer>
 
 </body>
